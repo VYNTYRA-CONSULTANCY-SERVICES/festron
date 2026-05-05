@@ -1,0 +1,8 @@
+name = "festron"
+compatibility_date = "2024-05-01"
+compatibility_flags = ["nodejs_compat"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "festron-d1"
+database_id = "fb3fda86-834a-48a9-a68c-b76fa2839b44"

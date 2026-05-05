@@ -1,0 +1,46 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "Students celebrating at a festival",
+      "imageUrl": "https://images.unsplash.com/photo-1719650932791-ba89aac31011?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjb2xsZWdlJTIwZmVzdGl2YWx8ZW58MHx8fHwxNzY2MDkxODE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "college festival"
+    },
+    {
+      "id": "saraswati-puja",
+      "description": "Saraswati Puja celebration poster",
+      "imageUrl": "https://static.vecteezy.com/system/resources/previews/038/455/994/non_2x/saraswati-puja-poster-post-happy-vasant-panchami-illustration-of-social-media-flyer-indian-festival-background-card-vector.jpg",
+      "imageHint": "saraswati puja college celebration"
+    },
+    {
+      "id": "ram-navami",
+      "description": "Ram Navami celebration background",
+      "imageUrl": "https://img.freepik.com/free-vector/happy-ram-navami-festival-celebration-temple-background-vector_1055-13092.jpg",
+      "imageHint": "ram navami college event"
+    },
+    {
+      "id": "janmashtami",
+      "description": "Janmashtami celebration greeting card",
+      "imageUrl": "https://img.freepik.com/premium-vector/happy-janmashtami-festival-celebration-greeting-card_1055-14785.jpg",
+      "imageHint": "janmashtami college celebration"
+    },
+    {
+      "id": "dj-night",
+      "description": "DJ Night fresher's party poster",
+      "imageUrl": "https://www.desievite.com/thumb_img/invitation/thumb-fp4-thumb-105.jpg",
+      "imageHint": "college dj night event"
+    },
+    {
+      "id": "garba-night",
+      "description": "Navratri Garba Night invitation card",
+      "imageUrl": "https://img.freepik.com/premium-vector/garba-night-vector-illustration-invitation-card-design-festival-navratri_129020-519.jpg",
+      "imageHint": "navratri garba college"
+    },
+    {
+      "id": "hackathon",
+      "description": "A college hackathon event",
+      "imageUrl": "https://media.licdn.com/dms/image/v2/D4D12AQEW6xm4Oaiodg/article-cover_image-shrink_600_2000/0/1663828169755?e=2147483647&v=beta&t=zguq3d0V6wmr-pD-cgKzI1VdSNFBJiv8HWkh4OD59tk",
+      "imageHint": "college hackathon"
+    }
+  ]
+}
